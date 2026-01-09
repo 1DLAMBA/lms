@@ -59,7 +59,7 @@ const AdminDashboard = () => {
                 <p className="page-subtitle">Manage video content and library resources</p>
             </div>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'minmax(300px, 1fr) 2fr', gap: '2rem', alignItems: 'start' }}>
+            <div className="admin-grid">
 
                 {/* ADD VIDEO FORM */}
                 <div className="glass-panel" style={{ padding: '2rem' }}>

@@ -25,7 +25,7 @@ const FilterBar = ({ filters, onFilterChange }) => {
                 <h3 style={{ margin: 0, fontSize: '1.1rem' }}>Filter Content</h3>
             </div>
 
-            <div className="grid-auto-fit" style={{ gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))', gap: '1rem' }}>
+            <div className="grid-auto-fit filter-grid" style={{ gap: '1rem' }}>
                 <div className="form-group" style={{ marginBottom: 0 }}>
                     <label className="form-label">Class Level</label>
                     <select
