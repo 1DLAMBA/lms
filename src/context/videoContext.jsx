@@ -14,12 +14,12 @@ export const useVideos = () => {
 export const VideoProvider = ({ children }) => {
     const [videos, setVideos] = useState(() => {
         // Try to load from local storage to simulate persistence during a session
-        const savedVideos = localStorage.getItem('smartlearn_videos_v2');
+        const savedVideos = localStorage.getItem('smartlearn_videos_v4');
         return savedVideos ? JSON.parse(savedVideos) : INITIAL_VIDEOS;
     });
 
     useEffect(() => {
-        localStorage.setItem('smartlearn_videos_v2', JSON.stringify(videos));
+        localStorage.setItem('smartlearn_videos_v4', JSON.stringify(videos));
     }, [videos]);
 
     const addVideo = (newVideo) => {

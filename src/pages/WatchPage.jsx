@@ -45,16 +45,16 @@ const WatchPage = () => {
                 <ArrowLeft size={18} /> Back
             </button>
 
-            <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 2fr) minmax(0, 1fr)', gap: '2rem', alignItems: 'start' }}>
+            <div className="watch-grid">
 
                 {/* Main Player Section */}
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '1.5rem' }}>
                     <VideoPlayer url={video.url} title={video.title} />
 
                     <div className="glass-panel" style={{ padding: '2rem' }}>
-                        <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: '1rem' }}>
-                            <div>
-                                <div style={{ display: 'flex', gap: '1rem', marginBottom: '1rem' }}>
+                        <div className="video-metadata">
+                            <div className="video-info">
+                                <div style={{ display: 'flex', gap: '1rem', marginBottom: '1rem', flexWrap: 'wrap' }}>
                                     <span style={{
                                         background: 'var(--primary)',
                                         color: 'white',
@@ -77,7 +77,7 @@ const WatchPage = () => {
                                     </span>
                                 </div>
 
-                                <h1 style={{ fontSize: '2rem', margin: '0 0 0.5rem 0', fontWeight: '800' }}>{video.title}</h1>
+                                <h1 style={{ fontSize: '2rem', margin: '0 0 0.5rem 0', fontWeight: '800', wordBreak: 'break-word' }}>{video.title}</h1>
                                 <p style={{ fontSize: '1.1rem', color: 'var(--text-muted)', margin: 0 }}>
                                     Topic: <span style={{ color: 'var(--text-main)' }}>{video.topic}</span>
                                 </p>
@@ -88,7 +88,7 @@ const WatchPage = () => {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 className="btn btn-secondary"
-                                style={{ flexShrink: 0, marginTop: '1rem' }}
+                                style={{ flexShrink: 0 }}
                                 title="Watch on External Site"
                             >
                                 <ExternalLink size={18} /> Open External

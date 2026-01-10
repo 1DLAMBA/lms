@@ -260,6 +260,28 @@ body {
   gap: 1rem;
 }
 
+/* Watch Page Layout */
+.watch-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+  align-items: start;
+}
+
+/* Video Metadata Section */
+.video-metadata {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.video-info {
+  flex: 1;
+  min-width: 250px;
+}
+
 /* Common Mobile Styles */
 @media (max-width: 768px) {
   .container {
@@ -284,6 +306,11 @@ body {
 
   .admin-grid {
     grid-template-columns: 1fr;
+  }
+
+  .watch-grid {
+    display: flex;
+    flex-direction: column;
   }
 
   .grid-auto-fit {

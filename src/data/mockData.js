@@ -31,7 +31,7 @@ export const INITIAL_VIDEOS = [
   },
   {
     id: '3',
-    title: 'Basic Geometry: Angles',
+    title: 'Understanding Geometry Basics',
     classLevel: 'JSS 1',
     subject: 'Mathematics',
     topic: 'Geometry',
@@ -48,5 +48,45 @@ export const INITIAL_VIDEOS = [
     url: 'https://www.youtube.com/watch?v=U3S3d6lC_GQ',
     thumbnail: 'https://img.youtube.com/vi/U3S3d6lC_GQ/maxresdefault.jpg',
     duration: '08:30'
+  },
+  {
+    id: '5',
+    title: 'Introduction to Cell Biology',
+    classLevel: 'SSS 1',
+    subject: 'Biology',
+    topic: 'Cell Biology',
+    url: 'https://www.youtube.com/watch?v=URUJD5NEXC8',
+    thumbnail: 'https://img.youtube.com/vi/URUJD5NEXC8/maxresdefault.jpg',
+    duration: '14:22'
+  },
+  {
+    id: '6',
+    title: 'Chemical Reactions and Equations',
+    classLevel: 'SSS 2',
+    subject: 'Chemistry',
+    topic: 'Stoichiometry',
+    url: 'https://www.youtube.com/watch?v=RnGu3xO2h74',
+    thumbnail: 'https://img.youtube.com/vi/RnGu3xO2h74/maxresdefault.jpg',
+    duration: '11:15'
+  },
+  {
+    id: '7',
+    title: 'Essay Writing Techniques',
+    classLevel: 'SSS 3',
+    subject: 'English Language',
+    topic: 'Essay Writing',
+    url: 'https://www.youtube.com/watch?v=AzMFv-lbSvA',
+    thumbnail: 'https://img.youtube.com/vi/AzMFv-lbSvA/maxresdefault.jpg',
+    duration: '16:40'
+  },
+  {
+    id: '8',
+    title: 'Trigonometry Fundamentals',
+    classLevel: 'SSS 3',
+    subject: 'Mathematics',
+    topic: 'Trigonometry',
+    url: 'https://www.youtube.com/watch?v=PUB0TaZ7bhA',
+    thumbnail: 'https://img.youtube.com/vi/PUB0TaZ7bhA/maxresdefault.jpg',
+    duration: '13:28'
   }
 ];
